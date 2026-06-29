@@ -1,0 +1,76 @@
+.main-container {
+    -fx-background-color: linear-gradient(to bottom right, #1e293b, #0f172a);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* Título */
+.title-label {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f8fafc;
+}
+
+/* Tarjeta */
+.calculator-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 18px;
+    -fx-padding: 30px;
+    -fx-min-width: 380px;
+    -fx-max-width: 380px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 20, 0.3, 0, 6);
+}
+
+/* Campos de texto */
+.input-field {
+    -fx-pref-width: 290px;
+    -fx-pref-height: 42px;
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-border-width: 2px;
+    -fx-font-size: 15px;
+    -fx-padding: 0 12px;
+    -fx-text-fill: #1e293b;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.input-field:focused {
+    -fx-border-color: #3b82f6;
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.5), 8, 0.4, 0, 0);
+}
+
+/* Botón */
+.sum-button {
+    -fx-pref-width: 290px;
+    -fx-pref-height: 42px;
+    -fx-background-color: #2563eb;
+    -fx-background-radius: 10px;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.sum-button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.sum-button:pressed {
+    -fx-background-color: #1e40af;
+}
+
+/* Resultado */
+.result-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #16a34a;
+}
+
+/* Error */
+.error-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #dc2626;
+}
